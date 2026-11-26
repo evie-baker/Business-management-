@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6f2">
+  <meta name="description" content="A calm, clear workspace for running the numbers behind your baking business.">
+  <title>Crumb &amp; Co. — Bakery business manager</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="storage.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview" aria-label="Crumb and Co home">
+        <span class="brand-mark">c<span>+</span></span>
+        <span class="brand-copy"><strong>crumb &amp; co.</strong><small>BAKERY STUDIO</small></span>
+      </a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-link active" data-page="overview"><span class="nav-icon">◫</span>Overview</button>
+        <button class="nav-link" data-page="ingredients"><span class="nav-icon">◌</span>Ingredients</button>
+        <button class="nav-link" data-page="recipes"><span class="nav-icon">▤</span>Recipes</button>
+        <button class="nav-link" data-page="products"><span class="nav-icon">✳</span>Products</button>
+        <button class="nav-link" data-page="orders"><span class="nav-icon">▣</span>Orders <span class="nav-count" id="order-count"></span></button>
+        <button class="nav-link" data-page="profitability"><span class="nav-icon">↗</span>Profitability</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-note"><span class="note-sparkle">✦</span><strong>Your numbers,</strong><br>made a little sweeter.<small>Everything stays on this device.</small></div>
+        <button class="nav-link" data-page="settings"><span class="nav-icon">⚙</span>Settings &amp; backup</button>
+        <div class="profile"><div class="avatar">B</div><div><strong id="sidebar-business">My bakery</strong><small>Owner workspace</small></div><span class="profile-dots">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobile-menu" aria-label="Open menu">☰</button>
+        <div class="breadcrumbs"><span>Workspace</span><b>/</b><strong id="page-crumb">Overview</strong></div>
+        <div class="topbar-right"><span class="saved-indicator"><i></i> Saved on this device</span><button class="top-action" data-action="new-order">＋ <span>New order</span></button></div>
+      </header>
+      <section class="page-content" id="page-content" aria-live="polite"></section>
+      <footer class="app-footer"><span>Made for the makers.</span><span>Crumb &amp; Co. <b>·</b> Bakery business manager</span></footer>
+    </main>
+  </div>
+  <div class="mobile-scrim" id="mobile-scrim"></div>
+  <div id="modal-root"></div>
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
