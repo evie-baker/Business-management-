@@ -35,3 +35,4 @@ This is local-only storage for now: there is no login, cloud sync, or cross-devi
 - `orders`: customer, due date, status, product line items, contact details, notes.
 
 All records are stored in one versioned document to make a later migration straightforward. No sample records are inserted; the workspace starts empty and ready for real business data.
+currency should be Ghana cedis
