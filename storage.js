@@ -20,7 +20,8 @@
     const base = emptyState();
     if (!value || typeof value !== 'object') return base;
     return { schemaVersion: SCHEMA_VERSION, settings: { ...base.settings, ...(value.settings || {}),
-      currency: value.settings?.currency || 'GHS', categoryMargins: value.settings?.categoryMargins || {} },
+      // This workspace uses Ghana cedis consistently, including for previously saved profiles.
+      currency: 'GHS', categoryMargins: value.settings?.categoryMargins || {} },
       ingredients: Array.isArray(value.ingredients) ? value.ingredients : [], recipes: Array.isArray(value.recipes) ? value.recipes : [],
       products: Array.isArray(value.products) ? value.products : [], orders: Array.isArray(value.orders) ? value.orders : [],
       overheads: Array.isArray(value.overheads) ? value.overheads : [] };
